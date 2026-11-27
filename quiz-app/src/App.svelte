@@ -15,6 +15,10 @@
   $effect(() => {
     if (progress.theme) document.documentElement.dataset.theme = progress.theme;
   });
+  // Phone browser chrome (status bar / address bar) matches the page background.
+  $effect(() => {
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0d1222' : '#f4f6fb');
+  });
   $effect(save);
 
   function go(view) {
@@ -64,9 +68,19 @@
       </button>
     </div>
   </header>
+
+  <!-- Phones: the same two tabs, at the bottom within thumb reach. -->
+  <nav class="tabbar" aria-label="Menu">
+    <button type="button" aria-pressed={ui.view === 'learn'} onclick={() => go('learn')}>
+      <span class="ic"><Icon name="book" size={20} /></span>Belajar
+    </button>
+    <button type="button" aria-pressed={ui.view === 'setup' || ui.view === 'result'} onclick={() => go('setup')}>
+      <span class="ic"><Icon name="pencil" size={20} /></span>Kuis
+    </button>
+  </nav>
 {/if}
 
-<main class="shell">
+<main class="shell" class:with-tabbar={ui.view !== 'quiz'}>
   {#if ui.view === 'learn'}
     <Learn onPractice={(t) => start(pick([t], Infinity), 'practice')} />
   {:else if ui.view === 'setup'}

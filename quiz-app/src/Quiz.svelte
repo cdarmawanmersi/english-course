@@ -24,15 +24,20 @@
     return () => clearInterval(id);
   });
 
-  let nextBtn;
+  let nextBtn, fbEl;
   async function choose(k) {
     if (locked) return;
     it.pick = k;
     if (!practice) return;
-    // Bring the explanation and the Next button into view on small screens; Enter then continues.
+    // Bring the explanation into view; Enter then continues. On phones the Next button is
+    // pinned to the bottom of the screen, so only the explanation needs scrolling to.
     await tick();
     nextBtn.focus({ preventScroll: true });
-    nextBtn.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    const pinned = getComputedStyle(nextBtn.parentElement).position === 'fixed';
+    (pinned ? fbEl : nextBtn).scrollIntoView({
+      block: 'nearest',
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+    });
   }
 
   function next() {
@@ -99,7 +104,7 @@
       </div>
     {/key}
 
-    <p class="fb {good ? 'good' : 'bad'}" aria-live="polite" hidden={!locked}>
+    <p class="fb {good ? 'good' : 'bad'}" aria-live="polite" hidden={!locked} bind:this={fbEl}>
       {#if locked}
         <strong>{good ? 'Benar!' : 'Kurang tepat.'}</strong>
         {#if !good}<span>Jawaban yang benar: <b>{L[it.ans]} · {it.opts[it.ans]}</b></span>{/if}

@@ -1,4 +1,5 @@
 <script>
+  import { onMount, tick } from 'svelte';
   import { T } from './lib/questions.js';
   import { counts, level } from './lib/quiz.js';
   import { progress, ui } from './lib/state.svelte.js';
@@ -23,16 +24,23 @@
   const mb = (b) => (b < 1e7 ? (b / 1e6).toFixed(1) : Math.round(b / 1e6)) + ' MB';
   let pdfOpen = $state(false);
   function openPdf(e) {
-    // Browsers that can't show a PDF inline (e.g. Chrome on Android) just follow the link.
-    if (!navigator.pdfViewerEnabled) return;
+    // Phones and browsers without an inline PDF viewer just follow the link (new tab):
+    // Chrome on Android can't render it inline, and iOS shows only page one in a frame.
+    if (!navigator.pdfViewerEnabled || matchMedia('(pointer: coarse)').matches) return;
     e.preventDefault();
     pdfOpen = true;
   }
 
   let article;
-  function select(t) {
+  // Keep the active meeting chip in view (horizontal row on phones, sidebar on desktop).
+  const revealActive = () => document.querySelector('.map-item.active')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+  onMount(revealActive);
+
+  async function select(t) {
     ui.lesson = t;
     if (article.getBoundingClientRect().top < 0) article.scrollIntoView({ block: 'start' });
+    await tick();
+    revealActive();
   }
 </script>
 
