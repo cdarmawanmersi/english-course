@@ -32,6 +32,8 @@ jobs:
         working-directory: quiz-app
       - run: npx vite build
         working-directory: quiz-app
+      # Slide PDFs sit next to the page, same as next to the local HTML file.
+      - run: cp -- *.pdf quiz-app/dist/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

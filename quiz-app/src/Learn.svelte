@@ -4,6 +4,7 @@
   import { progress, ui } from './lib/state.svelte.js';
   import Icon from './Icon.svelte';
   import LessonBody from './LessonBody.svelte';
+  import PdfViewer from './PdfViewer.svelte';
 
   let { onPractice } = $props();
 
@@ -15,6 +16,18 @@
   const done = $derived(keys.filter((t) => progress.studied[t]).length);
   const upNext = $derived(keys.find((t) => !progress.studied[t]));
   const last = $derived(progress.last[k]);
+
+  // Slides live next to the built HTML, locally and on GitHub Pages.
+  const pdf = $derived(T[k][3]);
+  const pdfHref = $derived('./' + encodeURIComponent(pdf.file));
+  const mb = (b) => (b < 1e7 ? (b / 1e6).toFixed(1) : Math.round(b / 1e6)) + ' MB';
+  let pdfOpen = $state(false);
+  function openPdf(e) {
+    // Browsers that can't show a PDF inline (e.g. Chrome on Android) just follow the link.
+    if (!navigator.pdfViewerEnabled) return;
+    e.preventDefault();
+    pdfOpen = true;
+  }
 
   let article;
   function select(t) {
@@ -72,6 +85,12 @@
         {#if last}<span>Kuis terakhir: <b class={level(last.r / last.n)}>{last.r}/{last.n} benar</b></span>{/if}
         {#if progress.studied[k]}<span class="hi">Sudah dipelajari</span>{/if}
       </div>
+      <div class="row">
+        <a class="btn ghost small" href={pdfHref} target="_blank" rel="noopener" onclick={openPdf}>
+          <Icon name="file" size={16} />Lihat slide lengkap
+          <span class="muted mono">PDF · {mb(pdf.bytes)}</span>
+        </a>
+      </div>
     </header>
 
     <div class="lesson-body">
@@ -97,3 +116,5 @@
     </nav>
   </article>
 </section>
+
+<PdfViewer open={pdfOpen} href={pdfHref} title="{T[k][0]} · {T[k][1]}" onclose={() => (pdfOpen = false)} />

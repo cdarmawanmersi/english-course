@@ -1,20 +1,20 @@
-// Topic code, title and kind per meeting.
+// Per meeting: code, title, kind, and the slide PDF that sits next to the built HTML.
 export const T = {
-  m2: ["M2", "Simple Present & Daily Routines", "Tense"],
-  m3: ["M3", "Simple Past", "Tense"],
-  m4: ["M4", "Future: will & be going to", "Tense"],
-  m5: ["M5", "Present Continuous", "Tense"],
-  m6: ["M6", "Degree of Comparison & Idioms", "Grammar"],
-  m7: ["M7", "Asking & Giving Opinions", "Expressions"],
-  m8: ["M8", "Present Perfect", "Tense"],
-  m9: ["M9", "Countable & Uncountable Nouns", "Grammar"],
-  m10: ["M10", "Giving Advice", "Expressions"],
-  m11: ["M11", "Adjectives -ed / -ing", "Grammar"],
-  m12: ["M12", "Side Hustles & Moonlighting", "Vocabulary"],
-  m13: ["M13", "Personal Pronouns & Common Mistakes", "Grammar"],
-  m14: ["M14", "Relative Pronouns", "Grammar"],
-  m15: ["M15", "Social Media", "Vocabulary"],
-  m16: ["M16", "New Year’s Resolution", "Vocabulary"],
+  m2: ["M2", "Simple Present & Daily Routines", "Tense", { file: "Meeting 2_Daily Routines.pdf", bytes: 12242380 }],
+  m3: ["M3", "Simple Past", "Tense", { file: "Meeting 3 - What did you do last weekend.pdf", bytes: 4485966 }],
+  m4: ["M4", "Future: will & be going to", "Tense", { file: "Meeting 4.pdf", bytes: 16718807 }],
+  m5: ["M5", "Present Continuous", "Tense", { file: "Meeting 5_What are you doing.pdf", bytes: 1021293 }],
+  m6: ["M6", "Degree of Comparison & Idioms", "Grammar", { file: "Meeting 6 - Degree of Comparison.pdf", bytes: 789714 }],
+  m7: ["M7", "Asking & Giving Opinions", "Expressions", { file: "Meeting 7 - What do you think.pdf", bytes: 914859 }],
+  m8: ["M8", "Present Perfect", "Tense", { file: "Meeting 8_What have you achieved.pdf", bytes: 507751 }],
+  m9: ["M9", "Countable & Uncountable Nouns", "Grammar", { file: "Meeting 9_Countable and Uncountable Nouns.pdf", bytes: 1205235 }],
+  m10: ["M10", "Giving Advice", "Expressions", { file: "Meeting 10 - Giving Advice.pdf", bytes: 572096 }],
+  m11: ["M11", "Adjectives -ed / -ing", "Grammar", { file: "Meeting 11 - I'm Amazed.pdf", bytes: 509772 }],
+  m12: ["M12", "Side Hustles & Moonlighting", "Vocabulary", { file: "Meeting 12 - Side Hustles & Moonlighting.pdf", bytes: 601962 }],
+  m13: ["M13", "Personal Pronouns & Common Mistakes", "Grammar", { file: "Meeting 13 - Personal Pronouns.pdf", bytes: 551036 }],
+  m14: ["M14", "Relative Pronouns", "Grammar", { file: "Meeting 18 - Relative Pronouns.pdf", bytes: 697688 }],
+  m15: ["M15", "Social Media", "Vocabulary", { file: "Meeting 15_Social Media.pdf", bytes: 2632783 }],
+  m16: ["M16", "New Year’s Resolution", "Vocabulary", { file: "Meeting 16_New Year's Resolution.pdf", bytes: 877010 }],
 };
 
 // [topic, question, [correct, ...wrong], explanation]. Options are shuffled at runtime.

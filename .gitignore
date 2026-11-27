@@ -1,4 +1,5 @@
 node_modules/
 dist/
-# Course handouts stay local (third-party material, repo is public).
-*.pdf
+# Personal answer notes stay local; only the slide PDFs are published.
+*Answers*.pdf
+*(Downloads)*.pdf
