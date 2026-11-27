@@ -2,7 +2,11 @@
 
 Media belajar interaktif untuk persiapan final exam (Meeting 2–16): ringkasan materi per meeting dan 164 soal kuis pilihan ganda dengan pembahasan.
 
-**Pakai:** buka `Final Exam Quiz.html` langsung di browser. Tidak perlu server atau internet (kecuali untuk font).
+**Online:** https://cdarmawanmersi.github.io/english-course/
+
+**Offline:** buka `Final Exam Quiz.html` langsung di browser. Tidak perlu server atau internet (kecuali untuk font).
+
+Setiap push ke `main` otomatis membuat ulang dan memperbarui versi online (lihat `.github/workflows/pages.yml`).
 
 **Ubah isi:** source ada di `quiz-app/` (Svelte 5 + Vite).
 
