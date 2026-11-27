@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Course handouts stay local (third-party material, repo is public).
+*.pdf
