@@ -1,5 +1,6 @@
 node_modules/
 dist/
-# Personal answer notes stay local; only the slide PDFs are published.
-*Answers*.pdf
-*(Downloads)*.pdf
+# Original handouts and personal answer notes stay local;
+# only the compressed web copies in slides/ are published.
+*.pdf
+!slides/*.pdf

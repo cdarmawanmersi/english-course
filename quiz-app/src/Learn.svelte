@@ -17,9 +17,9 @@
   const upNext = $derived(keys.find((t) => !progress.studied[t]));
   const last = $derived(progress.last[k]);
 
-  // Slides live next to the built HTML, locally and on GitHub Pages.
+  // Web copies of the slides (see scripts/compress_slides.py) sit in slides/ next to the built HTML.
   const pdf = $derived(T[k][3]);
-  const pdfHref = $derived('./' + encodeURIComponent(pdf.file));
+  const pdfHref = $derived('./slides/' + encodeURIComponent(pdf.file));
   const mb = (b) => (b < 1e7 ? (b / 1e6).toFixed(1) : Math.round(b / 1e6)) + ' MB';
   let pdfOpen = $state(false);
   function openPdf(e) {

@@ -12,6 +12,7 @@ Setiap push ke `main` otomatis membuat ulang dan memperbarui versi online (lihat
 
 - Soal: `quiz-app/src/lib/questions.js`
 - Ringkasan materi: `quiz-app/src/LessonBody.svelte`
+- Slide PDF ringan untuk preview: `slides/`, dibuat dari PDF asli dengan `python quiz-app/scripts/compress_slides.py` (perlu PyMuPDF)
 
 ```
 cd quiz-app
