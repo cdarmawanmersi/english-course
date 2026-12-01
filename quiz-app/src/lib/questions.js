@@ -1,4 +1,5 @@
-// Per meeting: code, title, kind, and the slide PDF that sits next to the built HTML.
+// Per meeting: code, title, kind, the slide PDF that sits next to the built HTML,
+// and optionally answered copies of the slides (sizes are filled in by scripts/compress_slides.py).
 export const T = {
   m2: ["M2", "Simple Present & Daily Routines", "Tense", { file: "Meeting 2_Daily Routines.pdf", bytes: 460568 }],
   m3: ["M3", "Simple Past", "Tense", { file: "Meeting 3 - What did you do last weekend.pdf", bytes: 417298 }],
@@ -11,11 +12,17 @@ export const T = {
   m10: ["M10", "Giving Advice", "Expressions", { file: "Meeting 10 - Giving Advice.pdf", bytes: 222014 }],
   m11: ["M11", "Adjectives -ed / -ing", "Grammar", { file: "Meeting 11 - I'm Amazed.pdf", bytes: 251710 }],
   m12: ["M12", "Side Hustles & Moonlighting", "Vocabulary", { file: "Meeting 12 - Side Hustles & Moonlighting.pdf", bytes: 225901 }],
-  m13: ["M13", "Personal Pronouns & Common Mistakes", "Grammar", { file: "Meeting 13 - Personal Pronouns.pdf", bytes: 283477 }],
+  m13: ["M13", "Personal Pronouns & Common Mistakes", "Grammar", { file: "Meeting 13 - Personal Pronouns.pdf", bytes: 283477 },
+    [{ file: "Meeting 13 - Personal Pronouns (Downloads).pdf", bytes: 319058, label: "Slide + jawaban" }]],
   m14: ["M14", "Relative Pronouns", "Grammar", { file: "Meeting 18 - Relative Pronouns.pdf", bytes: 467133 }],
-  m15: ["M15", "Social Media", "Vocabulary", { file: "Meeting 15_Social Media.pdf", bytes: 948231 }],
-  m16: ["M16", "New Year’s Resolution", "Vocabulary", { file: "Meeting 16_New Year's Resolution.pdf", bytes: 296857 }],
-  m17: ["M17", "Let’s Review: Tenses, -ed/-ing, Relative Pronouns", "Review", { file: "Meeting 17_Let’s Review!.pdf", bytes: 307430 }],
+  m15: ["M15", "Social Media", "Vocabulary", { file: "Meeting 15_Social Media.pdf", bytes: 948231 }, [
+    { file: "Meeting_15_Social_Media_With_Answers.pdf", bytes: 968804, label: "Slide + jawaban" },
+    { file: "Meeting_15_Social_Media_Natural_Answers.pdf", bytes: 933749, label: "Slide + jawaban natural" },
+  ]],
+  m16: ["M16", "New Year’s Resolution", "Vocabulary", { file: "Meeting 16_New Year's Resolution.pdf", bytes: 296857 },
+    [{ file: "Week 16 - New Year Resolution - Answers.pdf", bytes: 310430, label: "Slide + jawaban" }]],
+  m17: ["M17", "Let’s Review: Tenses, -ed/-ing, Relative Pronouns", "Review", { file: "Meeting 17_Let’s Review!.pdf", bytes: 307430 },
+    [{ file: "Meeting 17_Let’s Review! - Answers.pdf", bytes: 338008, label: "Slide + kunci jawaban" }]],
   m17t: ["M17", "Business English Trivia", "Vocabulary", { file: "Trivia Quiz - Business English.pdf", bytes: 1630401 }],
   sp: ["SP", "Speaking Mock Test", "Speaking", { file: "Speaking Mock Test.pdf", bytes: 1116832 }],
 };

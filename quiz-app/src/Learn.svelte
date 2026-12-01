@@ -19,16 +19,17 @@
   const last = $derived(progress.last[k]);
 
   // Web copies of the slides (see scripts/compress_slides.py) sit in slides/ next to the built HTML.
-  const pdf = $derived(T[k][3]);
-  const pdfHref = $derived('./slides/' + encodeURIComponent(pdf.file));
+  // The deck first, then any answered copies of it.
+  const pdfs = $derived([{ ...T[k][3], label: 'Lihat slide lengkap' }, ...(T[k][4] ?? [])]);
+  const href = (p) => './slides/' + encodeURIComponent(p.file);
   const mb = (b) => (b < 1e7 ? (b / 1e6).toFixed(1) : Math.round(b / 1e6)) + ' MB';
-  let pdfOpen = $state(false);
-  function openPdf(e) {
+  let viewing = $state(null);
+  function openPdf(e, p) {
     // Phones and browsers without an inline PDF viewer just follow the link (new tab):
     // Chrome on Android can't render it inline, and iOS shows only page one in a frame.
     if (!navigator.pdfViewerEnabled || matchMedia('(pointer: coarse)').matches) return;
     e.preventDefault();
-    pdfOpen = true;
+    viewing = p;
   }
 
   let article;
@@ -94,10 +95,12 @@
         {#if progress.studied[k]}<span class="hi">Sudah dipelajari</span>{/if}
       </div>
       <div class="row">
-        <a class="btn ghost small" href={pdfHref} target="_blank" rel="noopener" onclick={openPdf}>
-          <Icon name="file" size={16} />Lihat slide lengkap
-          <span class="muted mono">PDF · {mb(pdf.bytes)}</span>
-        </a>
+        {#each pdfs as p (p.file)}
+          <a class="btn ghost small" href={href(p)} target="_blank" rel="noopener" onclick={(e) => openPdf(e, p)}>
+            <Icon name="file" size={16} />{p.label}
+            <span class="muted mono">PDF · {mb(p.bytes)}</span>
+          </a>
+        {/each}
       </div>
     </header>
 
@@ -125,4 +128,9 @@
   </article>
 </section>
 
-<PdfViewer open={pdfOpen} href={pdfHref} title="{T[k][0]} · {T[k][1]}" onclose={() => (pdfOpen = false)} />
+<PdfViewer
+  open={!!viewing}
+  href={viewing && href(viewing)}
+  title="{T[k][0]} · {T[k][1]}{viewing?.file === pdfs[0].file ? '' : ' · ' + viewing?.label}"
+  onclose={() => (viewing = null)}
+/>
