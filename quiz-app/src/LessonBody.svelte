@@ -321,4 +321,78 @@
   <div><h4 class="label">Membicarakan resolusi</h4>
   <p><span class="pat">I will + V1</span> · <span class="pat">I’m going to + V1</span> · <span class="pat">I want to + V1</span></p>
   <p class="ex">I will manage my time better. I will improve my presentation skills. I’m starting a new hobby this month. I want to stop staying up too late and get enough sleep.</p></div>
+{:else if t === 'm17'}
+  <p>Review sebelum final exam: tenses (M2–M5, M8), alternatives to “very” (M5), adjectives -ed/-ing (M11), relative pronouns (M14), dan trivia quiz (lihat <b>M17 · Business English Trivia</b>).</p>
+  <div><h4 class="label">Pilih tense dari keterangan waktunya</h4>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th>Keterangan waktu</th><th>Tense</th><th>Rumus</th><th>Contoh</th></tr>
+    <tr><td>every day, usually, at 7 a.m. every day</td><td>Simple Present</td><td><span class="pat">S + V1(s/es)</span></td><td class="ex">I eat breakfast at 7 a.m. every day.</td></tr>
+    <tr><td>yesterday, last night/weekend, ago</td><td>Simple Past</td><td><span class="pat">S + V2</span></td><td class="ex">Mom went to the airport yesterday.</td></tr>
+    <tr><td>now, right now, at the moment</td><td>Present Continuous</td><td><span class="pat">S + am/is/are + V-ing</span></td><td class="ex">They are writing letters at the moment.</td></tr>
+    <tr><td>tomorrow, next week/month, later</td><td>Simple Future</td><td><span class="pat">S + will + V1</span></td><td class="ex">We will go to Bali next month.</td></tr>
+    <tr><td>already, many times, since, for</td><td>Present Perfect</td><td><span class="pat">S + have/has + V3</span></td><td class="ex">She has worked here since 2018.</td></tr>
+  </tbody></table></div></div>
+  <p class="note"><b>Ingat:</b> waktu lampau yang jelas (yesterday, last night) selalu Simple Past, bukan has/have: <span class="wrong">She has finished it last night</span> → <span class="right">She finished it last night</span>.</p>
+  <div class="cols">
+    <div><h4 class="label">-ed atau -ing?</h4><p><b>-ed</b> = perasaan orang: <i>I was excited. She felt embarrassed.</i><br><b>-ing</b> = penyebab perasaan: <i>The match was exciting. The news was shocking.</i><br>Setelah <i>feel/felt</i> hampir selalu -ed.</p></div>
+    <div><h4 class="label">Relative pronouns</h4><p><b>who</b> = orang · <b>which</b> = benda/tempat · <b>that</b> = orang atau benda · <b>whose</b> = milik, selalu diikuti kata benda (<i>whose car, whose roof</i>).</p></div>
+  </div>
+  <p>Daftar <b>alternatives to “very”</b> (very cold → freezing, very dirty → filthy, …) ada di M5.</p>
+{:else if t === 'm17t'}
+  <p>Trivia quiz dari Meeting 17: tiga ronde, yaitu singkatan, kosakata bisnis, dan idiom.</p>
+  <div><h4 class="label">Round 1 · Abbreviations</h4>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><td><b>ASAP</b></td><td>as soon as possible</td><td><b>CEO</b></td><td>Chief Executive Officer</td></tr>
+    <tr><td><b>FYI</b></td><td>for your information</td><td><b>ETA</b></td><td>Estimated Time of Arrival</td></tr>
+    <tr><td><b>BTW</b></td><td>by the way</td><td><b>DOB</b></td><td>date of birth</td></tr>
+    <tr><td><b>DIY</b></td><td>do it yourself</td><td><b>KPI</b></td><td>Key Performance Indicator</td></tr>
+    <tr><td><b>AKA</b></td><td>also known as</td><td><b>FAQ</b></td><td>frequently asked questions</td></tr>
+  </tbody></table></div></div>
+  <div><h4 class="label">Round 2 · Business vocabulary</h4>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th>Kata</th><th>Arti</th></tr>
+    <tr><td><b>call off</b> (a meeting)</td><td>membatalkan (cancel)</td></tr>
+    <tr><td><b>wrap up</b> (a project)</td><td>menyelesaikan (finish)</td></tr>
+    <tr><td><b>lay off</b> (employees)</td><td>memberhentikan karyawan, PHK</td></tr>
+    <tr><td><b>benchmark</b></td><td>standar/patokan untuk membandingkan</td></tr>
+    <tr><td><b>brainstorming</b></td><td>mengumpulkan ide bersama-sama</td></tr>
+    <tr><td><b>blue-collar</b></td><td>pekerja kasar/lapangan (manual labor)</td></tr>
+    <tr><td><b>white-collar</b></td><td>pekerja kantoran (office workers)</td></tr>
+    <tr><td><b>start-up</b></td><td>bisnis baru yang tumbuh cepat</td></tr>
+    <tr><td><b>burnout</b></td><td>kelelahan karena kerja berlebihan atau stres</td></tr>
+    <tr><td><b>break-even</b></td><td>balik modal: tidak untung, tidak rugi</td></tr>
+  </tbody></table></div></div>
+  <div><h4 class="label">Round 3 · Business idioms</h4>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><td><b>think outside the box</b></td><td>berpikir kreatif</td></tr>
+    <tr><td><b>a piece of cake</b></td><td>sangat mudah</td></tr>
+    <tr><td><b>break the ice</b></td><td>mencairkan suasana</td></tr>
+    <tr><td><b>low-hanging fruit</b></td><td>pekerjaan/peluang yang mudah diraih</td></tr>
+    <tr><td><b>go the extra mile</b></td><td>berusaha lebih dari yang diharapkan</td></tr>
+  </tbody></table></div></div>
+{:else if t === 'sp'}
+  <p>Tes berlangsung <b>3–4 menit per orang</b>. Pilih satu nomor (01–06, tidak boleh sama dengan teman), lalu jawab pertanyaan dari topik itu dengan jelas. Kalau belum paham pertanyaannya, boleh minta klarifikasi.</p>
+  <p class="note"><b>Rumus jawaban:</b> jawab → alasan (<i>because…</i>) → contoh/detail (<i>For example…</i>). Cukup 2–4 kalimat, jangan hanya satu kata.</p>
+  <div><h4 class="label">Pola jawaban</h4>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th>Pertanyaan</th><th>Pola</th><th>Contoh</th></tr>
+    <tr><td>How often…?</td><td><span class="pat">adverb of frequency + V1</span> (M2)</td><td class="ex">I use it every day, usually in the evening.</td></tr>
+    <tr><td>Do you prefer A or B?</td><td><span class="pat">I prefer + V-ing/noun + because…</span></td><td class="ex">I prefer meeting in person because it feels more personal.</td></tr>
+    <tr><td>Would you rather A or B?</td><td><span class="pat">I’d rather + V1 + because…</span></td><td class="ex">I’d rather work from home because I can save time.</td></tr>
+    <tr><td>Have you ever…?</td><td><span class="pat">Yes, I have / No, I haven’t + V2</span> (M8, M3)</td><td class="ex">Yes, I have. I took a break last year.</td></tr>
+    <tr><td>What’s the best… you’ve ever…?</td><td><span class="pat">The best… I’ve ever… was…</span> (M6, M8)</td><td class="ex">The best trip I’ve ever had was to Bali.</td></tr>
+    <tr><td>Plans / next year</td><td><span class="pat">I’m going to / I’d like to + V1</span> (M4)</td><td class="ex">I’m going to take an online course.</td></tr>
+    <tr><td>Health advice</td><td><span class="pat">You should + V1</span> (M10)</td><td class="ex">You should exercise regularly.</td></tr>
+    <tr><td>Should…? / opini</td><td><span class="pat">In my opinion, / I think… because…</span> (M7)</td><td class="ex">In my opinion, they shouldn’t, because it can be addictive.</td></tr>
+    <tr><td>Tidak paham</td><td colspan="2" class="ex">Sorry, could you repeat the question, please? / What do you mean by…?</td></tr>
+  </tbody></table></div></div>
+  <div><h4 class="label">Topik dan pertanyaan</h4>
+  <div class="cols">
+    <div><b>Social Media</b><ol><li>How often do you use social media?</li><li>What do you like and dislike about social media?</li><li>Would you rather share your daily life on Instagram or keep it private? Why?</li><li>Do you prefer chatting with friends through social media or meeting in person? Why?</li><li>Should children be allowed to use social media? Why or why not?</li><li>Have you ever taken a break from social media? Why or why not?</li></ol></div>
+    <div><b>Health and Lifestyle</b><ol><li>What do you do to stay healthy?</li><li>How do you manage stress?</li><li>Do you prefer cooking at home or eating out? Why?</li><li>Would you rather give up sugar or give up caffeine? Why?</li><li>What health advice would you give to someone who wants to be fit?</li><li>How do you balance work and health?</li></ol></div>
+    <div><b>Travel and Culture</b><ol><li>What’s the best trip you’ve ever had?</li><li>What country would you like to visit and why?</li><li>What are some cultural traditions in your country?</li><li>Would you rather travel to a new country every year or visit your favorite country many times? Why?</li><li>Would you rather travel with a detailed plan or go with the flow? Why?</li><li>Do you prefer historical places or modern cities? Why?</li></ol></div>
+    <div><b>Work and Business</b><ol><li>Would you rather work from home or in an office? Why?</li><li>Would you rather have a high-paying job you dislike or a lower-paying job you love? Why?</li><li>Would you rather run your own business or work for a big company? Why?</li><li>What skills are important in the workplace today?</li><li>What are the advantages of working from the office?</li><li>What are the challenges of starting your own business?</li></ol></div>
+    <div><b>Daily Life</b><ol><li>What’s something you wish you had more time for?</li><li>What do you usually do after work?</li><li>How do you usually spend your weekends?</li><li>Do you prefer shopping online or at physical stores? Why?</li><li>Do you prefer planning your day or being spontaneous? Why?</li><li>Would you rather have a super busy morning or a super busy evening? Why?</li></ol></div>
+    <div><b>Future Plans</b><ol><li>What are your plans for the next six months?</li><li>What would you like to achieve by the end of this month?</li><li>Is there anything new you would like to try next year? What’s that?</li><li>Which country would you like to visit in the next few years?</li><li>What is one habit you would like to change?</li><li>What activity do you want to try at least once in your life?</li></ol></div>
+  </div></div>
 {/if}

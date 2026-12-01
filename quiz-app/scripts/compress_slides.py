@@ -6,7 +6,8 @@ so slides stay sharp and searchable. Originals are never modified.
 
 Usage (from the course folder):  python quiz-app/scripts/compress_slides.py [MAX_PX] [QUALITY]
 Reads the PDFs listed in quiz-app/src/lib/questions.js, writes them to slides/ and updates
-the sizes shown on the "Lihat slide lengkap" buttons. Defaults keep every file under 1 MB.
+the sizes shown on the "Lihat slide lengkap" buttons. Defaults keep image-heavy decks under 1 MB;
+vector-heavy ones (the trivia quiz, ~1.6 MB) can't shrink further this way.
 """
 import pathlib
 import re

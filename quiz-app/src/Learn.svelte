@@ -86,7 +86,7 @@
 
   <article class="card lesson" bind:this={article}>
     <header class="lesson-head">
-      <span class="eyebrow">Meeting {T[k][0].slice(1)} · {T[k][2]}</span>
+      <span class="eyebrow">{T[k][0][0] === 'M' ?'Meeting ' + T[k][0].slice(1) : 'Final Exam'} · {T[k][2]}</span>
       <h2 class="title"><span class="hl">{T[k][1]}</span></h2>
       <div class="lesson-meta">
         <span>{counts[k]} soal latihan</span>

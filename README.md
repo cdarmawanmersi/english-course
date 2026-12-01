@@ -1,6 +1,6 @@
 # English Course · Final Exam Review
 
-Media belajar interaktif untuk persiapan final exam (Meeting 2–16): ringkasan materi per meeting dan 164 soal kuis pilihan ganda dengan pembahasan.
+Media belajar interaktif untuk persiapan final exam (Meeting 2–17 + Speaking Mock Test): ringkasan materi per meeting dan 241 soal kuis pilihan ganda dengan pembahasan.
 
 **Online:** https://cdarmawanmersi.github.io/english-course/
 
