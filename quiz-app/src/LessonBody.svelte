@@ -324,6 +324,17 @@
 {:else if t === 'm17'}
   <p>Review sebelum final exam: tenses (M2–M5, M8), alternatives to “very” (M5), adjectives -ed/-ing (M11), dan relative pronouns (M14). Trivia quiz ada di <b>M17 · Business English Trivia</b>. Tiap bagian diberi <b>analogi</b> sederhana supaya gampang diingat.</p>
 
+  <div><h4 class="label">Kisi-kisi final exam</h4>
+  <p>Soal final exam akan mirip latihan di slide M17 (kunci jawabannya ada di tombol slide berjawaban di bawah):</p>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th>Bagian</th><th>Bentuk soal</th><th>Contoh</th></tr>
+    <tr><td>1 · Tenses (20 soal)</td><td>Pilih satu dari dua bentuk kata kerja</td><td class="ex">Mom goes/went to the airport yesterday.</td></tr>
+    <tr><td>2 · Alternatives to “very”</td><td>Hafalkan 18 pasang kata</td><td class="ex">very cold → freezing</td></tr>
+    <tr><td>3 · -ed / -ing (10 soal)</td><td>Pilih satu dari dua adjective</td><td class="ex">The movie was so bored/boring that I almost fell asleep.</td></tr>
+    <tr><td>4 · Relative pronouns (10 soal)</td><td>Isi dengan who, whose, which, atau that</td><td class="ex">The woman ___ car was stolen reported it to the police.</td></tr>
+  </tbody></table></div>
+  <p>Walaupun tidak tertulis di daftar materi, soal tenses juga memuat <b>Present Perfect</b> (<i>has visited, have finished, have seen, has worked</i>).</p></div>
+
   <div><h4 class="label">1 · Tenses: lihat “rambu waktu” dulu</h4>
   <p class="note"><b>Analogi</b>Keterangan waktu (yesterday, now, tomorrow…) itu seperti <b>rambu jalan</b>. Sebelum menyetir, kamu lihat rambunya dulu, baru pilih jalur. Di soal tenses juga begitu: cari kata waktunya dulu, jangan langsung menebak kata kerjanya.</p>
   <div class="cols">
@@ -412,7 +423,8 @@
     <li><b>Lihat kata sebelum titik-titik:</b> orang → <i>who</i>, benda/tempat → <i>which</i>.</li>
     <li><b>Lihat kata sesudahnya:</b> kalau langsung kata benda (<i>car, roof, assignment</i>) dan bisa diartikan “-nya”, jawabannya <i>whose</i>, untuk orang maupun benda: <i>The house whose roof was damaged</i> = rumah yang atapnya rusak.</li>
     <li><b>who vs whom:</b> <i>who</i> diikuti kata kerja (<i>who teaches, who won</i>). <i>whom</i> diikuti subjek baru (<i>whom I spoke to</i>).</li>
-  </ol></div>
+  </ol>
+  <p class="note"><b>Tips ujian</b>Di soal isian, <i>that</i> boleh menggantikan <i>who</i> atau <i>which</i>, seperti kunci serep. Tapi <i>that</i> <b>tidak bisa</b> menggantikan <i>whose</i>: <span class="wrong">The woman that car was stolen</span> → <span class="right">The woman whose car was stolen</span>.</p></div>
 
   <div><h4 class="label">Contekan cepat saat ujian</h4>
   <div class="tablewrap"><table class="f"><tbody>
