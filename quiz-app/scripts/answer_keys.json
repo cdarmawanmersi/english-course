@@ -2412,7 +2412,7 @@
  "Speaking Mock Test.pdf": [
   {
    "after": 4,
-   "title": "Sample Answers · Social Media",
+   "title": "Sample Answers 1/4 · Social Media",
    "rows": [
     [
      "1. How often do you use social media?\n*I use it every day, usually in the evening, because it helps me relax.*",
@@ -2442,7 +2442,7 @@
   },
   {
    "after": 4,
-   "title": "Other Sample Answers · Social Media",
+   "title": "Sample Answers 2/4 · Social Media",
    "rows": [
     [
      "1. How often do you use social media?\n*I don't use it very often, maybe two or three times a week, because I'm busy with work. For example, I only check Instagram on weekends.*",
@@ -2471,8 +2471,68 @@
    ]
   },
   {
+   "after": 4,
+   "title": "Sample Answers 3/4 · Social Media",
+   "rows": [
+    [
+     "1. How often do you use social media?\n*I use it all the time, maybe five hours a day, because I love watching short videos. For example, I always watch TikTok before I go to bed.*",
+     ""
+    ],
+    [
+     "2. What do you like and dislike about social media?\n*I like it because I can find good restaurants and promos. However, I don't like it when there are too many ads.*",
+     ""
+    ],
+    [
+     "3. Would you rather share your daily life on Instagram or keep it private? Why?\n*I'd rather keep it private because my personal life isn't interesting for other people. I only share photos in my family's WhatsApp group.*",
+     ""
+    ],
+    [
+     "4. Do you prefer chatting with friends through social media or meeting in person? Why?\n*I prefer meeting in person because I can see their facial expressions, so there are fewer misunderstandings. For example, I meet my best friends for coffee every month.*",
+     ""
+    ],
+    [
+     "5. Should children be allowed to use social media? Why or why not?\n*In my opinion, they shouldn't use it until they are thirteen, because they can see dangerous content and talk to strangers.*",
+     ""
+    ],
+    [
+     "6. Have you ever taken a break from social media? Why or why not?\n*Yes, I have. I deleted TikTok for a month because I spent too much time on it. After that, I slept better and read more books.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 4,
+   "title": "Sample Answers 4/4 · Social Media",
+   "rows": [
+    [
+     "1. How often do you use social media?\n*I use it a few times a day, mostly for work, because my team shares updates there. For example, I check LinkedIn every morning.*",
+     ""
+    ],
+    [
+     "2. What do you like and dislike about social media?\n*What I like most is that I can follow the news quickly. What I dislike is that it makes me compare my life with other people's lives.*",
+     ""
+    ],
+    [
+     "3. Would you rather share your daily life on Instagram or keep it private? Why?\n*I'd rather share it, but only with close friends. For example, I use the Close Friends feature on Instagram Stories.*",
+     ""
+    ],
+    [
+     "4. Do you prefer chatting with friends through social media or meeting in person? Why?\n*Both are good, but I prefer chatting online on weekdays because I'm busy. On weekends, I'd rather meet my friends in person.*",
+     ""
+    ],
+    [
+     "5. Should children be allowed to use social media? Why or why not?\n*I think they should be allowed, because social media can be educational. For example, my nephew learns English from YouTube videos.*",
+     ""
+    ],
+    [
+     "6. Have you ever taken a break from social media? Why or why not?\n*No, I haven't, but I'd like to try it. I think a break could help me focus more on my work and my family.*",
+     ""
+    ]
+   ]
+  },
+  {
    "after": 5,
-   "title": "Sample Answers · Health and Lifestyle",
+   "title": "Sample Answers 1/4 · Health and Lifestyle",
    "rows": [
     [
      "1. What do you do to stay healthy?\n*I usually jog on weekends and eat more vegetables because I want to stay fit.*",
@@ -2502,7 +2562,7 @@
   },
   {
    "after": 5,
-   "title": "Other Sample Answers · Health and Lifestyle",
+   "title": "Sample Answers 2/4 · Health and Lifestyle",
    "rows": [
     [
      "1. What do you do to stay healthy?\n*I drink a lot of water and try to sleep eight hours a night. I also walk to the office every morning.*",
@@ -2517,7 +2577,7 @@
      ""
     ],
     [
-     "4. Would you rather give up sugar or give up caffeine? Why?\n*I'd rather give up caffeine because I don't drink coffee very often. But I can't live without chocolate and sweet tea!*",
+     "4. Would you rather give up sugar or give up caffeine? Why?\n*I'd rather give up caffeine because I don't drink coffee very often. But I can't live without cake and ice cream!*",
      ""
     ],
     [
@@ -2531,8 +2591,68 @@
    ]
   },
   {
+   "after": 5,
+   "title": "Sample Answers 3/4 · Health and Lifestyle",
+   "rows": [
+    [
+     "1. What do you do to stay healthy?\n*I follow an exercise plan: I work out four times a week, twice for strength training and twice for cardio. I also make a meal plan every Sunday for the whole week because I want to eat healthier food.*",
+     ""
+    ],
+    [
+     "2. How do you manage stress?\n*I usually sleep for a while or take a long shower. It helps me feel fresh again, so I can think more clearly.*",
+     ""
+    ],
+    [
+     "3. Do you prefer cooking at home or eating out? Why?\n*I prefer cooking at home because I enjoy it. For example, I often cook fried rice and soup for my family on weekends.*",
+     ""
+    ],
+    [
+     "4. Would you rather give up sugar or give up caffeine? Why?\n*I'd rather give up sugar because too much sugar is bad for my teeth and my weight. I can drink my coffee without sugar.*",
+     ""
+    ],
+    [
+     "5. What health advice would you give to someone who wants to be fit?\n*You should find a sport that you enjoy, for example badminton or swimming. If you enjoy it, it's easier to do it regularly.*",
+     ""
+    ],
+    [
+     "6. How do you balance work and health?\n*I always take the stairs instead of the elevator, and I stand up and stretch every hour. It's simple, but it helps me stay active at work.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 5,
+   "title": "Sample Answers 4/4 · Health and Lifestyle",
+   "rows": [
+    [
+     "1. What do you do to stay healthy?\n*I try to eat less sugar and fried food. I also go cycling every Sunday morning because it's fun and good for my heart.*",
+     ""
+    ],
+    [
+     "2. How do you manage stress?\n*I write a to-do list because my stress usually comes from having too many tasks. When I finish one task, I feel more relaxed.*",
+     ""
+    ],
+    [
+     "3. Do you prefer cooking at home or eating out? Why?\n*I prefer eating out because it saves time. After work, I'm too tired to cook, so I usually buy food near my office.*",
+     ""
+    ],
+    [
+     "4. Would you rather give up sugar or give up caffeine? Why?\n*I'd rather give up caffeine because coffee makes me nervous and I can't sleep at night. I usually drink juice or water instead.*",
+     ""
+    ],
+    [
+     "5. What health advice would you give to someone who wants to be fit?\n*If I were you, I would join a gym with a friend. You should also drink more water and stop drinking sweet drinks.*",
+     ""
+    ],
+    [
+     "6. How do you balance work and health?\n*I try to finish my work before 6 p.m., so I still have time to exercise and sleep early. I think health is more important than overtime.*",
+     ""
+    ]
+   ]
+  },
+  {
    "after": 6,
-   "title": "Sample Answers · Travel and Culture",
+   "title": "Sample Answers 1/4 · Travel and Culture",
    "rows": [
     [
      "1. What's the best trip you've ever had?\n*The best trip I've ever had was to Bali because the beaches were beautiful.*",
@@ -2562,7 +2682,7 @@
   },
   {
    "after": 6,
-   "title": "Other Sample Answers · Travel and Culture",
+   "title": "Sample Answers 2/4 · Travel and Culture",
    "rows": [
     [
      "1. What's the best trip you've ever had?\n*The best trip I've ever had was to Yogyakarta with my friends. We visited Malioboro and tried gudeg. It was really fun.*",
@@ -2591,8 +2711,68 @@
    ]
   },
   {
+   "after": 6,
+   "title": "Sample Answers 3/4 · Travel and Culture",
+   "rows": [
+    [
+     "1. What's the best trip you've ever had?\n*The best trip I've ever had was to Lombok with my family. We went snorkeling, and the water was crystal clear.*",
+     ""
+    ],
+    [
+     "2. What country would you like to visit and why?\n*I'd like to visit Italy because I love Italian food. I want to eat real pizza in Naples and see the Colosseum in Rome.*",
+     ""
+    ],
+    [
+     "3. What are some cultural traditions in your country?\n*One tradition is gotong royong, which means working together. For example, people in my neighborhood clean the streets together every month.*",
+     ""
+    ],
+    [
+     "4. Would you rather travel to a new country every year or visit your favorite country many times? Why?\n*I'd rather travel to a new country every year because I want to collect as many experiences as possible. Every trip teaches me something new.*",
+     ""
+    ],
+    [
+     "5. Would you rather travel with a detailed plan or go with the flow? Why?\n*I'd rather travel with a detailed plan because I get nervous in new places. I always book my hotel and tickets early.*",
+     ""
+    ],
+    [
+     "6. Do you prefer historical places or modern cities? Why?\n*I prefer historical places because they have interesting stories. For example, I enjoyed visiting Kota Tua, the old town in Jakarta.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 6,
+   "title": "Sample Answers 4/4 · Travel and Culture",
+   "rows": [
+    [
+     "1. What's the best trip you've ever had?\n*The best trip I've ever had was to Japan two years ago. I visited Tokyo and Kyoto, and the trains were really clean and always on time.*",
+     ""
+    ],
+    [
+     "2. What country would you like to visit and why?\n*I'd like to visit Turkey because I want to ride a hot air balloon in Cappadocia. The photos look amazing.*",
+     ""
+    ],
+    [
+     "3. What are some cultural traditions in your country?\n*On Independence Day, we have fun competitions like panjat pinang and the cracker-eating contest. Everyone joins, from kids to adults.*",
+     ""
+    ],
+    [
+     "4. Would you rather travel to a new country every year or visit your favorite country many times? Why?\n*I'd rather visit my favorite country many times because I can explore it more deeply. For example, every time I go to Japan, I visit a different city.*",
+     ""
+    ],
+    [
+     "5. Would you rather travel with a detailed plan or go with the flow? Why?\n*I'd rather do both: I plan the hotel and the flights, but I go with the flow for the daily activities. It's more relaxing that way.*",
+     ""
+    ],
+    [
+     "6. Do you prefer historical places or modern cities? Why?\n*I prefer modern cities because I like shopping and trying new cafés. Historical places are interesting, but I get bored there quickly.*",
+     ""
+    ]
+   ]
+  },
+  {
    "after": 7,
-   "title": "Sample Answers · Work and Business",
+   "title": "Sample Answers 1/4 · Work and Business",
    "rows": [
     [
      "1. Would you rather work from home or in an office? Why?\n*I'd rather work from home because I can save time on the commute.*",
@@ -2622,7 +2802,7 @@
   },
   {
    "after": 7,
-   "title": "Other Sample Answers · Work and Business",
+   "title": "Sample Answers 2/4 · Work and Business",
    "rows": [
     [
      "1. Would you rather work from home or in an office? Why?\n*I'd rather work in an office because I can focus better there. At home, I get distracted easily by my phone.*",
@@ -2651,8 +2831,68 @@
    ]
   },
   {
+   "after": 7,
+   "title": "Sample Answers 3/4 · Work and Business",
+   "rows": [
+    [
+     "1. Would you rather work from home or in an office? Why?\n*I'd rather work from home because I can spend more time with my family. For example, I can have lunch with my kids.*",
+     ""
+    ],
+    [
+     "2. Would you rather have a high-paying job you dislike or a lower-paying job you love? Why?\n*I'd rather have a lower-paying job I love because I spend most of my day at work. If I hated my job, I would feel stressed every day.*",
+     ""
+    ],
+    [
+     "3. Would you rather run your own business or work for a big company? Why?\n*I'd rather work for a big company because I can learn a lot from experienced people. There are also good benefits, like health insurance.*",
+     ""
+    ],
+    [
+     "4. What skills are important in the workplace today?\n*I think English is very important because many companies work with international clients. Problem-solving skills are also important.*",
+     ""
+    ],
+    [
+     "5. What are the advantages of working from the office?\n*One advantage is that the office has good facilities, like fast internet and meeting rooms. I also don't get distracted by housework.*",
+     ""
+    ],
+    [
+     "6. What are the challenges of starting your own business?\n*One challenge is the competition, because there are many similar businesses. You need a unique idea to attract customers.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 7,
+   "title": "Sample Answers 4/4 · Work and Business",
+   "rows": [
+    [
+     "1. Would you rather work from home or in an office? Why?\n*I'd rather work in an office because I like meeting my colleagues. Working from home every day makes me feel lonely.*",
+     ""
+    ],
+    [
+     "2. Would you rather have a high-paying job you dislike or a lower-paying job you love? Why?\n*I'd rather have a high-paying job first because I need to save money. After a few years, I can look for a job I love.*",
+     ""
+    ],
+    [
+     "3. Would you rather run your own business or work for a big company? Why?\n*I'd rather run my own business because I want to make my own decisions. For example, I'd like to open a small coffee shop.*",
+     ""
+    ],
+    [
+     "4. What skills are important in the workplace today?\n*In my opinion, the most important skill is adapting to change, because technology changes very quickly. For example, we need to learn how to use AI tools.*",
+     ""
+    ],
+    [
+     "5. What are the advantages of working from the office?\n*It's easier to build relationships with colleagues. For example, we often have lunch together, so we know each other better.*",
+     ""
+    ],
+    [
+     "6. What are the challenges of starting your own business?\n*It's risky because you can lose your money. You also have to do everything yourself at the beginning, like marketing and accounting.*",
+     ""
+    ]
+   ]
+  },
+  {
    "after": 8,
-   "title": "Sample Answers · Daily Life",
+   "title": "Sample Answers 1/4 · Daily Life",
    "rows": [
     [
      "1. What's something you wish you had more time for?\n*I wish I had more time for reading because it helps me relax.*",
@@ -2682,7 +2922,7 @@
   },
   {
    "after": 8,
-   "title": "Other Sample Answers · Daily Life",
+   "title": "Sample Answers 2/4 · Daily Life",
    "rows": [
     [
      "1. What's something you wish you had more time for?\n*I wish I had more time for exercise because I sit all day at work. I'd like to go swimming more often.*",
@@ -2711,8 +2951,68 @@
    ]
   },
   {
+   "after": 8,
+   "title": "Sample Answers 3/4 · Daily Life",
+   "rows": [
+    [
+     "1. What's something you wish you had more time for?\n*I wish I had more time for my family. I usually work until late, so I only see them in the evening.*",
+     ""
+    ],
+    [
+     "2. What do you usually do after work?\n*I usually take a shower, have dinner, and then play games online with my friends. I go to bed at around 11 p.m.*",
+     ""
+    ],
+    [
+     "3. How do you usually spend your weekends?\n*I usually do chores on Saturday, like washing my clothes and cleaning my room. On Sunday, I just relax and watch movies.*",
+     ""
+    ],
+    [
+     "4. Do you prefer shopping online or at physical stores? Why?\n*I prefer shopping online because there are a lot of discounts and free shipping. For example, I always wait for big sales like 12.12.*",
+     ""
+    ],
+    [
+     "5. Do you prefer planning your day or being spontaneous? Why?\n*I prefer planning my day because I have a lot of meetings. I always put my schedule in my phone calendar the night before.*",
+     ""
+    ],
+    [
+     "6. Would you rather have a super busy morning or a super busy evening? Why?\n*I'd rather have a busy morning because I want to relax in the evening. After 7 p.m., I just want to rest with my family.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 8,
+   "title": "Sample Answers 4/4 · Daily Life",
+   "rows": [
+    [
+     "1. What's something you wish you had more time for?\n*I wish I had more time for my hobby, playing the guitar. I haven't played it for months because I'm too busy.*",
+     ""
+    ],
+    [
+     "2. What do you usually do after work?\n*I take an English course twice a week after work. On other days, I just rest at home because I'm tired.*",
+     ""
+    ],
+    [
+     "3. How do you usually spend your weekends?\n*I usually go hiking or cycling with my friends because I love being outdoors. Last weekend, we climbed a hill near Bogor.*",
+     ""
+    ],
+    [
+     "4. Do you prefer shopping online or at physical stores? Why?\n*I prefer physical stores because I can take the product home right away. I don't like waiting for the delivery.*",
+     ""
+    ],
+    [
+     "5. Do you prefer planning your day or being spontaneous? Why?\n*I prefer a mix: I plan my working hours, but I'm spontaneous on weekends. It makes my life more balanced and fun.*",
+     ""
+    ],
+    [
+     "6. Would you rather have a super busy morning or a super busy evening? Why?\n*I'd rather have a busy evening because my brain works better at night. In the morning, I'm still sleepy.*",
+     ""
+    ]
+   ]
+  },
+  {
    "after": 9,
-   "title": "Sample Answers · Future Plans",
+   "title": "Sample Answers 1/4 · Future Plans",
    "rows": [
     [
      "1. What are your plans for the next six months?\n*I'm going to take an online course because I want to improve my English.*",
@@ -2742,7 +3042,7 @@
   },
   {
    "after": 9,
-   "title": "Other Sample Answers · Future Plans",
+   "title": "Sample Answers 2/4 · Future Plans",
    "rows": [
     [
      "1. What are your plans for the next six months?\n*I'm going to save money for a holiday. I'm also going to learn how to drive.*",
@@ -2766,6 +3066,66 @@
     ],
     [
      "6. What activity do you want to try at least once in your life?\n*I want to try skydiving because it looks exciting, even though I'm a little scared.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 9,
+   "title": "Sample Answers 3/4 · Future Plans",
+   "rows": [
+    [
+     "1. What are your plans for the next six months?\n*I'm going to look for a new job because I want a new challenge. I'm also going to update my CV and my LinkedIn profile.*",
+     ""
+    ],
+    [
+     "2. What would you like to achieve by the end of this month?\n*I'd like to pass my English final exam with a good score because I've studied really hard for it.*",
+     ""
+    ],
+    [
+     "3. Is there anything new you would like to try next year? What's that?\n*Yes, I'd like to run a half marathon because I want to challenge myself. I'm going to start training this month.*",
+     ""
+    ],
+    [
+     "4. Which country would you like to visit in the next few years?\n*I'd like to visit Thailand because it's close and not too expensive. I want to try the street food in Bangkok.*",
+     ""
+    ],
+    [
+     "5. What is one habit you would like to change?\n*I'd like to stop eating junk food because it's bad for my health. I'm going to bring my own lunch to work.*",
+     ""
+    ],
+    [
+     "6. What activity do you want to try at least once in your life?\n*I want to see the northern lights at least once in my life because they look magical in photos.*",
+     ""
+    ]
+   ]
+  },
+  {
+   "after": 9,
+   "title": "Sample Answers 4/4 · Future Plans",
+   "rows": [
+    [
+     "1. What are your plans for the next six months?\n*I'm going to lose five kilos before my sister's wedding, so I'm going to go to the gym three times a week.*",
+     ""
+    ],
+    [
+     "2. What would you like to achieve by the end of this month?\n*I'd like to save one million rupiah. I'm going to cook at home more often and stop buying coffee every day.*",
+     ""
+    ],
+    [
+     "3. Is there anything new you would like to try next year? What's that?\n*Yes, I'd like to learn Japanese because I'm planning to visit Japan. I think it will be difficult but fun.*",
+     ""
+    ],
+    [
+     "4. Which country would you like to visit in the next few years?\n*I'd like to visit the Netherlands because I want to see the tulip fields. I've seen them on Instagram, and they look beautiful.*",
+     ""
+    ],
+    [
+     "5. What is one habit you would like to change?\n*I'd like to stop procrastinating. I often do my tasks at the last minute, so I always feel stressed before deadlines.*",
+     ""
+    ],
+    [
+     "6. What activity do you want to try at least once in your life?\n*I want to climb a high mountain, like Mount Rinjani, because I want to watch the sunrise from the top.*",
      ""
     ]
    ]

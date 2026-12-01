@@ -38,7 +38,7 @@ export const T = {
   m17t: ["M17", "Business English Trivia", "Vocabulary", { file: "Trivia Quiz - Business English.pdf", bytes: 1630401 },
     [{ file: "Trivia Quiz - Business English - Answers.pdf", bytes: 1657362, label: "Slide + jawaban" }]],
   sp: ["SP", "Speaking Mock Test", "Speaking", { file: "Speaking Mock Test.pdf", bytes: 1116832 },
-    [{ file: "Speaking Mock Test - Answers.pdf", bytes: 1164042, label: "Slide + contoh jawaban" }]],
+    [{ file: "Speaking Mock Test - Answers.pdf", bytes: 1190229, label: "Slide + contoh jawaban" }]],
 };
 
 // [topic, question, [correct, ...wrong], explanation]. Options are shuffled at runtime.
