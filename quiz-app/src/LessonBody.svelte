@@ -322,22 +322,106 @@
   <p><span class="pat">I will + V1</span> · <span class="pat">I’m going to + V1</span> · <span class="pat">I want to + V1</span></p>
   <p class="ex">I will manage my time better. I will improve my presentation skills. I’m starting a new hobby this month. I want to stop staying up too late and get enough sleep.</p></div>
 {:else if t === 'm17'}
-  <p>Review sebelum final exam: tenses (M2–M5, M8), alternatives to “very” (M5), adjectives -ed/-ing (M11), relative pronouns (M14), dan trivia quiz (lihat <b>M17 · Business English Trivia</b>).</p>
-  <div><h4 class="label">Pilih tense dari keterangan waktunya</h4>
-  <div class="tablewrap"><table class="f"><tbody>
-    <tr><th>Keterangan waktu</th><th>Tense</th><th>Rumus</th><th>Contoh</th></tr>
-    <tr><td>every day, usually, at 7 a.m. every day</td><td>Simple Present</td><td><span class="pat">S + V1(s/es)</span></td><td class="ex">I eat breakfast at 7 a.m. every day.</td></tr>
-    <tr><td>yesterday, last night/weekend, ago</td><td>Simple Past</td><td><span class="pat">S + V2</span></td><td class="ex">Mom went to the airport yesterday.</td></tr>
-    <tr><td>now, right now, at the moment</td><td>Present Continuous</td><td><span class="pat">S + am/is/are + V-ing</span></td><td class="ex">They are writing letters at the moment.</td></tr>
-    <tr><td>tomorrow, next week/month, later</td><td>Simple Future</td><td><span class="pat">S + will + V1</span></td><td class="ex">We will go to Bali next month.</td></tr>
-    <tr><td>already, many times, since, for</td><td>Present Perfect</td><td><span class="pat">S + have/has + V3</span></td><td class="ex">She has worked here since 2018.</td></tr>
-  </tbody></table></div></div>
-  <p class="note"><b>Ingat:</b> waktu lampau yang jelas (yesterday, last night) selalu Simple Past, bukan has/have: <span class="wrong">She has finished it last night</span> → <span class="right">She finished it last night</span>.</p>
+  <p>Review sebelum final exam: tenses (M2–M5, M8), alternatives to “very” (M5), adjectives -ed/-ing (M11), dan relative pronouns (M14). Trivia quiz ada di <b>M17 · Business English Trivia</b>. Tiap bagian diberi <b>analogi</b> sederhana supaya gampang diingat.</p>
+
+  <div><h4 class="label">1 · Tenses: lihat “rambu waktu” dulu</h4>
+  <p class="note"><b>Analogi</b>Keterangan waktu (yesterday, now, tomorrow…) itu seperti <b>rambu jalan</b>. Sebelum menyetir, kamu lihat rambunya dulu, baru pilih jalur. Di soal tenses juga begitu: cari kata waktunya dulu, jangan langsung menebak kata kerjanya.</p>
   <div class="cols">
-    <div><h4 class="label">-ed atau -ing?</h4><p><b>-ed</b> = perasaan orang: <i>I was excited. She felt embarrassed.</i><br><b>-ing</b> = penyebab perasaan: <i>The match was exciting. The news was shocking.</i><br>Setelah <i>feel/felt</i> hampir selalu -ed.</p></div>
-    <div><h4 class="label">Relative pronouns</h4><p><b>who</b> = orang · <b>which</b> = benda/tempat · <b>that</b> = orang atau benda · <b>whose</b> = milik, selalu diikuti kata benda (<i>whose car, whose roof</i>).</p></div>
-  </div>
-  <p>Daftar <b>alternatives to “very”</b> (very cold → freezing, very dirty → filthy, …) ada di M5.</p>
+    <div><b>Simple Present = jadwal tetap</b>
+      <p>Seperti <b>jadwal kereta</b> atau alarm yang bunyi tiap pagi: kegiatan rutin yang selalu sama.</p>
+      <p><span class="pat">S + V1(s/es)</span></p>
+      <ul class="tags"><li>every day</li><li>usually</li><li>always</li><li>every morning</li></ul>
+      <p class="ex">I eat breakfast at 7 a.m. every day.</p>
+      <p>He/she/it (satu orang/benda) → V1 + s/es: <i>she works</i>. I/you/we/they → V1 polos: <i>the students practice</i>.</p></div>
+    <div><b>Simple Past = foto di album</b>
+      <p>Seperti <b>foto lama</b> di album: kejadiannya sudah selesai dan jelas kapan terjadinya.</p>
+      <p><span class="pat">S + V2</span></p>
+      <ul class="tags"><li>yesterday</li><li>last night/weekend</li><li>two days ago</li></ul>
+      <p class="ex">Mom went to the airport yesterday.</p>
+      <p><i>Did/didn’t</i> sudah membawa “cap masa lalu”, jadi kata kerjanya kembali ke V1. Satu kalimat cukup satu cap: <span class="wrong">didn’t went</span> → <span class="right">didn’t go</span>.</p></div>
+    <div><b>Present Continuous = siaran langsung</b>
+      <p>Seperti <b>live streaming</b>: kejadiannya sedang berlangsung saat kamu bicara.</p>
+      <p><span class="pat">S + am/is/are + V-ing</span></p>
+      <ul class="tags"><li>now</li><li>right now</li><li>at the moment</li><li>Look!</li></ul>
+      <p class="ex">They are writing letters at the moment.</p>
+      <p><i>am/is/are</i> dan <i>-ing</i> itu <b>sepasang sepatu</b>, harus dipakai dua-duanya: <span class="wrong">She writing</span> / <span class="wrong">He is type</span> → <span class="right">She is writing</span> / <span class="right">He is typing</span>.</p></div>
+    <div><b>Simple Future = catatan di kalender</b>
+      <p>Seperti menulis <b>janji di kalender</b> untuk hari yang belum datang.</p>
+      <p><span class="pat">S + will + V1</span></p>
+      <ul class="tags"><li>tomorrow</li><li>next week/month</li><li>later</li></ul>
+      <p class="ex">We will go to Bali next month.</p>
+      <p>Setelah <i>will</i>, kata kerja selalu polos untuk semua subjek: <span class="wrong">she will buys</span> → <span class="right">she will buy</span>.</p></div>
+    <div><b>Present Perfect = centang di to-do list</b>
+      <p>Seperti <b>tanda centang ✓</b> di to-do list atau stempel di paspor: yang penting <b>hasilnya sudah ada sekarang</b>, bukan kapan persisnya.</p>
+      <p><span class="pat">S + have/has + V3</span></p>
+      <ul class="tags"><li>already</li><li>just</li><li>many times</li><li>ever / never</li><li>since</li><li>for</li></ul>
+      <p class="ex">I have seen that movie already.</p>
+      <p>I/you/we/they → <b>have</b>, he/she/it → <b>has</b>.</p></div>
+  </div></div>
+
+  <div><h4 class="label">Jebakan favorit: Present Perfect vs Simple Past</h4>
+  <p class="note"><b>Analogi</b>Simple Past itu <b>foto yang ada tanggalnya</b> di belakang (kapan-nya jelas). Present Perfect itu <b>piala di lemari</b>: orang tahu kamu pernah menang, tapi tanggalnya tidak disebut. Begitu kalimat menyebut waktu lampau yang jelas (yesterday, last night, in 2020), pakai Simple Past.</p>
+  <ul>
+    <li><span class="wrong">She has finished her homework last night.</span> → <span class="right">She finished her homework last night.</span></li>
+    <li><span class="right">He has visited Paris many times.</span> (berapa kali, bukan kapan → Present Perfect)</li>
+    <li><span class="right">She has worked here since 2018.</span> (mulai 2018 dan sampai sekarang masih bekerja)</li>
+  </ul>
+  <p><b>since</b> = titik mulai, seperti tanggal di karcis masuk (<i>since 2018, since Monday</i>). <b>for</b> = lamanya, seperti angka di stopwatch (<i>for five years, for two hours</i>).</p></div>
+
+  <div><h4 class="label">Cara mengerjakan soal tenses (4 langkah)</h4>
+  <p>Contoh: <i>He ___ Paris many times.</i></p>
+  <ol>
+    <li><b>Cari rambu waktunya</b> → <i>many times</i></li>
+    <li><b>Tentukan tense-nya</b> → pengalaman sampai sekarang = Present Perfect</li>
+    <li><b>Cek subjeknya</b> → <i>He</i> → pakai <i>has</i></li>
+    <li><b>Ubah kata kerjanya</b> → visit → visited (V3)</li>
+  </ol>
+  <p>Jawaban: <span class="right">He has visited Paris many times.</span></p></div>
+
+  <div><h4 class="label">2 · Alternatives to “very”: versi naik level</h4>
+  <p class="note"><b>Analogi</b><i>very + kata biasa</i> itu seperti <b>menambah gula satu sendok lagi</b>. Kata penggantinya sudah langsung <b>versi paling manis</b>: lebih singkat dan terdengar lebih natural.</p>
+  <ul class="tags"><li>very happy → thrilled</li><li>very sad → heartbroken</li><li>very angry → furious</li><li>very weak → feeble</li><li>very strong → powerful</li><li>very quiet → silent</li><li>very cold → freezing</li><li>very hot → boiling</li><li>very big → huge</li><li>very small → tiny</li><li>very rich → wealthy</li><li>very poor → destitute</li><li>very bright → luminous</li><li>very dark → gloomy</li><li>very fast → swift</li><li>very slow → sluggish</li><li>very clean → pristine</li><li>very dirty → filthy</li></ul>
+  <p class="ex">It’s very cold today. → It’s freezing today.</p>
+  <p>Karena sudah “level maksimal”, jangan ditambah <i>very</i> lagi: <span class="wrong">very freezing</span> → <span class="right">freezing</span> (kalau mau menegaskan: <i>absolutely freezing</i>).</p></div>
+
+  <div><h4 class="label">3 · -ed atau -ing: penerima atau pengirim?</h4>
+  <p class="note"><b>Analogi</b>Bayangkan perasaan itu <b>paket kiriman</b>. Yang <b>-ing</b> adalah <b>pengirimnya</b> (film, berita, rapat), yang <b>-ed</b> adalah <b>penerimanya</b> (orang yang merasakan). Film yang <i>boring</i> mengirim rasa bosan, penontonnya yang jadi <i>bored</i>.</p>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th></th><th>-ing (pengirim)</th><th>-ed (penerima)</th></tr>
+    <tr><td>Siapa</td><td>Benda/situasi/orang yang <b>menyebabkan</b> perasaan</td><td>Orang yang <b>merasakan</b></td></tr>
+    <tr><td>Tanyakan</td><td>“Apa yang bikin?”</td><td>“Siapa yang merasa?”</td></tr>
+    <tr><td>Contoh</td><td class="ex">The match was exciting.<br>The news was shocking.<br>The long meeting was exhausting.</td><td class="ex">I was excited about my trip.<br>She felt embarrassed.<br>We were amazed by the scenery.</td></tr>
+  </tbody></table></div>
+  <ul>
+    <li>Setelah <i>feel/felt</i> hampir selalu -ed: <i>felt confused, felt embarrassed</i>.</li>
+    <li>Pola <i>be + -ed + preposisi</i>: <i>frightened of, disappointed with, excited about</i>.</li>
+    <li>Hati-hati: <i>I am boring</i> = aku orangnya membosankan (aku yang bikin orang lain bosan). <i>I am bored</i> = aku merasa bosan. Beda dua huruf, beda arti!</li>
+  </ul></div>
+
+  <div><h4 class="label">4 · Relative pronouns: kata “yang” versi Inggris</h4>
+  <p class="note"><b>Analogi</b>Relative pronoun itu <b>lem</b> yang menempelkan dua kalimat jadi satu, sama seperti kata <b>“yang”</b> dalam bahasa Indonesia. Bedanya, bahasa Inggris punya beberapa “yang”, tergantung apa yang dibicarakan.</p>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th>Pronoun</th><th>Arti</th><th>Untuk</th><th>Contoh</th></tr>
+    <tr><td><b>who</b></td><td>yang (orang)</td><td>orang sebagai pelaku</td><td class="ex">The teacher who teaches English is very friendly.</td></tr>
+    <tr><td><b>whom</b></td><td>yang (orang)</td><td>orang yang dikenai tindakan</td><td class="ex">The man whom I spoke to is the CEO.</td></tr>
+    <tr><td><b>which</b></td><td>yang (benda)</td><td>benda, hewan, tempat</td><td class="ex">The restaurant which we visited last weekend was excellent.</td></tr>
+    <tr><td><b>that</b></td><td>yang (serbaguna)</td><td>orang atau benda, seperti kunci serep</td><td class="ex">The movie that we watched last night was really interesting.</td></tr>
+    <tr><td><b>whose</b></td><td>yang …-nya</td><td>kepemilikan, selalu + kata benda</td><td class="ex">The woman whose car was stolen reported it to the police.<br>= Wanita yang <b>mobilnya</b> dicuri…</td></tr>
+  </tbody></table></div>
+  <ol>
+    <li><b>Lihat kata sebelum titik-titik:</b> orang → <i>who</i>, benda/tempat → <i>which</i>.</li>
+    <li><b>Lihat kata sesudahnya:</b> kalau langsung kata benda (<i>car, roof, assignment</i>) dan bisa diartikan “-nya”, jawabannya <i>whose</i>, untuk orang maupun benda: <i>The house whose roof was damaged</i> = rumah yang atapnya rusak.</li>
+    <li><b>who vs whom:</b> <i>who</i> diikuti kata kerja (<i>who teaches, who won</i>). <i>whom</i> diikuti subjek baru (<i>whom I spoke to</i>).</li>
+  </ol></div>
+
+  <div><h4 class="label">Contekan cepat saat ujian</h4>
+  <div class="tablewrap"><table class="f"><tbody>
+    <tr><th>Kalau soalnya…</th><th>Tanyakan dulu</th></tr>
+    <tr><td>Titik-titik di kata kerja</td><td>Rambu waktunya apa? → pilih tense → cek subjek</td></tr>
+    <tr><td>Pilihan pasangan -ed / -ing</td><td>Pengirim (-ing) atau penerima (-ed) perasaan?</td></tr>
+    <tr><td>Pilihan who / which / whose</td><td>Sebelumnya orang atau benda? Sesudahnya langsung kata benda (“-nya”)?</td></tr>
+    <tr><td>Ada “very + kata”</td><td>Ada satu kata yang lebih kuat? (very cold → freezing)</td></tr>
+  </tbody></table></div></div>
 {:else if t === 'm17t'}
   <p>Trivia quiz dari Meeting 17: tiga ronde, yaitu singkatan, kosakata bisnis, dan idiom.</p>
   <div><h4 class="label">Round 1 · Abbreviations</h4>
