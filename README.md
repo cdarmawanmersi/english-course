@@ -13,7 +13,7 @@ Setiap push ke `main` otomatis membuat ulang dan memperbarui versi online (lihat
 - Soal: `quiz-app/src/lib/questions.js`
 - Ringkasan materi: `quiz-app/src/LessonBody.svelte`
 - Slide PDF ringan untuk preview: `slides/`, dibuat dari PDF asli dengan `python quiz-app/scripts/compress_slides.py` (perlu PyMuPDF)
-- Slide berjawaban: didaftarkan di elemen ke-5 tiap materi di `questions.js`. Versi M17 dibuat dengan `python quiz-app/scripts/m17_answers.py`
+- Slide berjawaban: didaftarkan di elemen ke-5 tiap materi di `questions.js`. Halaman kunci jawaban ada di `quiz-app/scripts/answer_keys.json`, dibuat menjadi PDF dengan `python quiz-app/scripts/answer_keys.py` (lalu jalankan `compress_slides.py`)
 
 ```
 cd quiz-app
